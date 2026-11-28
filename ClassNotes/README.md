@@ -32,6 +32,15 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 🧩 **Agent Formulation:** $\text{LLM} \rightarrow \text{AI Assistant } (\text{Role} + \text{LLM}) \rightarrow \text{AI Agent } (\text{Role} + \text{LLM} + \text{Tools} + \text{Memory} + \text{Loop}) \rightarrow \text{Agentic AI}$.
 - 🗺️ **Curriculum Path:** LLM Intuition $\rightarrow$ AI Assistant $\rightarrow$ AI Agent $\rightarrow$ System Design, Python Deep Hands-on & Agent Architecture (Memory, RAG, MCP).
 
+### 📐 [004. Deconstructing AI: What is a Model? (28-11-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/004.WhatisModel-28-11-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/004.WhatisModel-28-11-2026/diagram.pdf)
+- 🗣️ **Conversational Intelligence:** Moving from pure arithmetic calculation to machines interacting with humans in natural language.
+- 🏛️ **Historical Pioneers:** Walter Pitts (1943, artificial neurons), Alan Turing (1950, Turing test), John McCarthy (1956, AI terminology).
+- 🔄 **Three Eras of AI:** Rule-Based AI (1950–1960) $\rightarrow$ Classical Machine Learning (1980–2010) $\rightarrow$ Transformers & Foundation Models (2017+).
+- 📁 **The L1 vs L2 Principle:** In L1 *"ls is a file"*; in L2 **"Model is also a file"** (serialized weights & mathematical parameters).
+- 🧪 **Mathematical First Principles:** Why hardcoded `if-else` fails on unseen data vs how linear regression ($y = mx + c$) learns patterns to generalize predictions ($hours \rightarrow marks$).
+- 🧩 **AI System Hierarchy:** $\text{Model} \rightarrow \text{LLM} \rightarrow \text{AI Assistant} \rightarrow \text{AI Agent} \rightarrow \text{Agentic AI}$.
+
 ---
 
 ## 🧭 How to Use These Notes 💡
