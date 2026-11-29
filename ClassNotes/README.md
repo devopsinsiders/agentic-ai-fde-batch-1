@@ -41,6 +41,16 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 🧪 **Mathematical First Principles:** Why hardcoded `if-else` fails on unseen data vs how linear regression ($y = mx + c$) learns patterns to generalize predictions ($hours \rightarrow marks$).
 - 🧩 **AI System Hierarchy:** $\text{Model} \rightarrow \text{LLM} \rightarrow \text{AI Assistant} \rightarrow \text{AI Agent} \rightarrow \text{Agentic AI}$.
 
+### 🔬 [005. Deconstructing AI: What is a Model? (Part 2) — Math to Artifact (29-11-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/005.WhatisaModel-29-11-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/005.WhatisaModel-29-11-2026/diagram.pdf)
+- 🪄 **Demystifying AI:** AI is not magic; it is a mathematical pattern-matching system learning from data.
+- 🚫 **The Procedural Fallacy:** Why static `if-else` code fails or falls through (`hours = 5`) vs mathematical generalization.
+- 📐 **From Math to Formula:** Step-by-step derivation of $y = mx + c$ ($y = 10x + 25$) from study hours vs marks data.
+- 💾 **The Serialization Pipeline:** How Python training scripts dump learned parameters into a deployable model file (`study_marks_model.pkl`) for inference ($hours = 20 \rightarrow marks = 225$).
+- 〰️ **Model Spectrum:** Linear regression vs polynomial (non-linear curves) vs logistic regression (S-curve probabilities).
+- 🚀 **The FDE Mandate:** *"Humko model banana hi nahi hai"* — why Forward Deployed Engineers focus on foundation model integration, MCP, RAG, and agentic workflows rather than training from scratch.
+- 🐍 **Environment Isolation:** Setting up `.venv` for production Python runtime isolation.
+
 ---
 
 ## 🧭 How to Use These Notes 💡
