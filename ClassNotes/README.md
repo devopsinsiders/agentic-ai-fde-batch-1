@@ -51,6 +51,14 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 🚀 **The FDE Mandate:** *"Humko model banana hi nahi hai"* — why Forward Deployed Engineers focus on foundation model integration, MCP, RAG, and agentic workflows rather than training from scratch.
 - 🐍 **Environment Isolation:** Setting up `.venv` for production Python runtime isolation.
 
+### 📁 [006. LLM is a File: Tokenization, Embeddings & Attention (05-12-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/006.LLMisaFile-05-12-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/006.LLMisaFile-05-12-2026/diagram.pdf)
+- 💾 **LLM as a File:** Extending `study_marks_model.pkl` to `llm.pkl` — LLMs are serialized mathematical models performing next-token prediction.
+- 🔤 **Tokenization & Vocabulary:** Mapping ~171k English words and subwords (`Educ` + `ation`) to unique Token IDs.
+- 📐 **Vector Embeddings:** Representing Token IDs in $n$-dimensional space so semantically related terms (`mango`/`lichi`, `tiger`/`lion`) cluster together.
+- 🎯 **Attention Score:** Disambiguating polysemous words like `date` across different contexts using attention weights.
+- 🏢 **Foundation Model Ecosystem:** Major labs with massive data scale (Microsoft, Google, Meta, Anthropic, AWS, OpenAI, DeepSeek).
+
 ---
 
 ## 🧭 How to Use These Notes 💡
