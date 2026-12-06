@@ -59,6 +59,13 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 🎯 **Attention Score:** Disambiguating polysemous words like `date` across different contexts using attention weights.
 - 🏢 **Foundation Model Ecosystem:** Major labs with massive data scale (Microsoft, Google, Meta, Anthropic, AWS, OpenAI, DeepSeek).
 
+### 🔌 [007. LLM is an API Call: Artifacts, Runtimes & Inference Endpoints (06-12-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/007.LLMisaAPICall-06-12-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/007.LLMisaAPICall-06-12-2026/diagram.pdf)
+- 📦 **Artifacts & Runtimes:** React (`HTML/CSS/JS` $\rightarrow$ `nginx`), Java (`.war` $\rightarrow$ `Tomcat`), and AI (`.pkl`/`.safetensors` $\rightarrow$ `Ollama`/`vLLM`).
+- 💻 **3 Hosting Requirements:** GPU Compute + Serving Runtime (`Ollama`/`vLLM`) + Model Artifact (`Gemma 4 .safetensors`).
+- 🌐 **LLM as an API Call:** Interacting with models via REST endpoints (`http://localhost:11434/api/generate`) using JSON payloads (Postman / `curl`).
+- 💳 **Cloud & Token Billing:** How cloud providers meter **Input Tokens** and **Output Tokens** over managed APIs.
+
 ---
 
 ## 🧭 How to Use These Notes 💡
