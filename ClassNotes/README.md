@@ -66,6 +66,14 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 🌐 **LLM as an API Call:** Interacting with models via REST endpoints (`http://localhost:11434/api/generate`) using JSON payloads (Postman / `curl`).
 - 💳 **Cloud & Token Billing:** How cloud providers meter **Input Tokens** and **Output Tokens** over managed APIs.
 
+### 🌐 [008. REST APIs: Client-Server Architecture, HTTP & JSON (12-12-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/008.RESTAPI-12-12-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/008.RESTAPI-12-12-2026/diagram.pdf)
+- 🔌 **API & REST API:** *"Do application ke bich communication ka madhyam"* — universal client-server communication over HTTP.
+- 🖥️ **Client & Server:** Frontend (`React`/`Next.js`/`Angular` $\rightarrow$ `nginx`) talking to Backend (`Python`/`Java`/`.NET`) and `Postgres` across languages.
+- 🧱 **The 4 Request Pillars:** HTTP Endpoint, HTTP Method (`GET`, `POST`, `PUT`, `DELETE`), HTTP Headers (`Content-Type`, `Authorization: Bearer <Token>`), and Request Body (`JSON`).
+- 📥 **HTTP Response:** Response Headers, Response Body, and HTTP Response Codes.
+- 🛠️ **Lab Prep:** Install Postman to test REST API calls.
+
 ---
 
 ## 🧭 How to Use These Notes 💡
