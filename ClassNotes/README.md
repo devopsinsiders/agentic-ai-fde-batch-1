@@ -74,6 +74,13 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 📥 **HTTP Response:** Response Headers, Response Body, and HTTP Response Codes.
 - 🛠️ **Lab Prep:** Install Postman to test REST API calls.
 
+### 📮 [009. REST APIs & Postman: Architecture, Endpoints & Microservices (13-12-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/009.RestAPIandPostman-13-12-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/009.RestAPIandPostman-13-12-2026/diagram.pdf)
+- 🤝 **API Taxonomy:** Architecture (`REST`, `SOAP`, `GraphQL`, `gRPC`) & Access (`Public`, `Private`, `Partners B2B`).
+- 🧱 **4 REST Components:** Endpoint (URL), Method (`GET`, `POST`, `PUT`, `DELETE`), Header (`contentType: json`, `Authorization: token`), and Body (`JSON`).
+- 🗡️ **Postman & Tools:** Calling APIs via GUI (`Postman`), CLI (`curl`), and code (`Python`, `Java`, `Go`, `JS`) using public APIs (`https://dog.ceo`).
+- 🎬 **Microservices Architecture:** `neelamcinema` frontend communicating with `booking`, `auth`, `wallet`, and `catalog` services (`L1 + L2 = FDE`).
+
 ---
 
 ## 🧭 How to Use These Notes 💡
