@@ -81,6 +81,13 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 🗡️ **Postman & Tools:** Calling APIs via GUI (`Postman`), CLI (`curl`), and code (`Python`, `Java`, `Go`, `JS`) using public APIs (`https://dog.ceo`).
 - 🎬 **Microservices Architecture:** `neelamcinema` frontend communicating with `booking`, `auth`, `wallet`, and `catalog` services (`L1 + L2 = FDE`).
 
+### 🐙 [010. GitHub REST API in Detail: JSON, Endpoints & Postman Lab (19-12-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/010.GitHubAPIinDetail-19-12-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/010.GitHubAPIinDetail-19-12-2026/diagram.pdf)
+- 📡 **Endpoint Sources:** Third-Party APIs (Dogs, NASA, GitHub, Ollama, Groq) vs Self-Hosted Dockerized services (Regal Cinema).
+- 📄 **JSON Deep Dive:** Comparing Terraform Maps (`=`) vs JSON (`:`), key/value rules, and nested objects (`rg-dhondhu`).
+- 🚀 **GitHub REST API Lab:** Creating a repo (`POST https://api.github.com/user/repos`) via Postman with `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, and JSON body (`lemon-repo`).
+- 📝 **Homework:** Create a new branch and delete a GitHub repo using REST APIs.
+
 ---
 
 ## 🧭 How to Use These Notes 💡
