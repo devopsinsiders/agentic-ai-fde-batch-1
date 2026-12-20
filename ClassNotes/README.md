@@ -88,6 +88,13 @@ Every session is documented here with in-depth notes 📝, system architecture d
 - 🚀 **GitHub REST API Lab:** Creating a repo (`POST https://api.github.com/user/repos`) via Postman with `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, and JSON body (`lemon-repo`).
 - 📝 **Homework:** Create a new branch and delete a GitHub repo using REST APIs.
 
+### ⚡ [011. LLM REST APIs: Ollama, Groq, Weights & Local Inference (20-12-2026)](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/011.LLMAPI's-20-12-2026/notes.md)
+- 📊 **Schematic:** [`diagram.pdf`](file:///c:/DevOpsInsiders/AgenticAIBatch1/agentic-ai-fde-batch-1/ClassNotes/011.LLMAPI's-20-12-2026/diagram.pdf)
+- 🔄 **GitHub API Revision:** Repository Delete (`DELETE`), Repository Create (`POST`), and User Details (`GET`).
+- 🦙 **Ollama Local Inference:** Installing Ollama (`irm https://ollama.com/install.ps1 | iex`), hardware requirements (~8 GB RAM), and calling `http://localhost:11434/api/generate` via Postman.
+- ⚖️ **Model Weights:** Trained numerical parameters encoding learned patterns during training.
+- 🎤 **Interview Prep & Groq Homework:** Calling Groq APIs with an API key and key interview questions on Ollama, Inference, Weights, Ports, and Streaming.
+
 ---
 
 ## 🧭 How to Use These Notes 💡
